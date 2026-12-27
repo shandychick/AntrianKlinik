@@ -1,7 +1,7 @@
 package main
 import "fmt"
 
-const MAX int = 100
+const MAX int = 9999
 
 type Tanggal struct{
 	hari  int
